@@ -23,29 +23,29 @@ PicList 是一款开源的图片管理软件，支持本地和云端图片的浏
 :root,
 .light,
 [data-theme='light'] {
-  --background-image: url("http://xxx.com/img.png") !important;
-  --background-image-opacity: 0.7 !important;
-  --background-blur: 5px !important;
-  --color-text-primary: #1d1d1f !important;
-  --color-text-secondary: #6e6e73 !important;
-  --color-text-tertiary: #86868b !important;
-  --color-background-primary: #ffffff !important;
-  --color-background-secondary: #f5f5f7 !important;
-  --color-background-tertiary: #fbfbfd !important;
+  --background-image: url("http://xxx.com/img.png");
+  --background-image-opacity: 0.7;
+  --background-blur: 5px;
+  --color-text-primary: #1d1d1f;
+  --color-text-secondary: #6e6e73;
+  --color-text-tertiary: #86868b;
+  --color-background-primary: #ffffff;
+  --color-background-secondary: #f5f5f7;
+  --color-background-tertiary: #fbfbfd;
 }
 
 /* 深色 */
 :root.dark,
 .dark,
 [data-theme='dark'] {
-  --background-image: url("http://xxx.com/img.png") !important;
-  --background-image-opacity: 0.7 !important;
-  --background-blur: 5px !important;
-  --color-text-primary: #f5f5f7 !important;
-  --color-text-secondary: #a1a1a6 !important;
-  --color-text-tertiary: #86868b !important;
-  --color-background-primary: #000000 !important;
-  --color-background-secondary: #1c1c1e !important;
-  --color-background-tertiary: #2c2c2e !important;
+  --background-image: url("http://xxx.com/img.png");
+  --background-image-opacity: 0.7;
+  --background-blur: 5px;
+  --color-text-primary: #f5f5f7;
+  --color-text-secondary: #a1a1a6;
+  --color-text-tertiary: #86868b;
+  --color-background-primary: #000000;
+  --color-background-secondary: #1c1c1e;
+  --color-background-tertiary: #2c2c2e;
 }
 ```
